@@ -2,7 +2,7 @@
 
 **`Estudante de Análise e Desenvolvimento de Sistemas | Buscando estágio em tecnologia`**
 
-Sou estudante do 1º período de Análise e Desenvolvimento de Sistemas Tenho praticado com projetos próprios e estudo continuamente tecnologias como HTML, CSS e Python. Busco uma oportunidade para aplicar meus conhecimentos e crescer profissionalmente na área de tecnologia.
+Sou estudante do 2º período de Análise e Desenvolvimento de Sistemas Tenho praticado com projetos próprios e estudo continuamente tecnologias como HTML, CSS e Python. Busco uma oportunidade para aplicar meus conhecimentos e crescer profissionalmente na área de tecnologia.
 
 
 ### 🤖 Linguagens e Tecnologias
